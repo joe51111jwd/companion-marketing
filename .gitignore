@@ -39,3 +39,26 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# agent-framework baseline
+.env
+.env.*
+!.env.example
+*.key
+node_modules/
+.venv/
+venv/
+__pycache__/
+vendor/
+dist/
+build/
+out/
+coverage/
+.next/
+.cache/
+*.log
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
